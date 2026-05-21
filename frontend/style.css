@@ -1,0 +1,155 @@
+/* Import premium typography */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap');
+
+/* Global styles */
+html, body, [data-testid="stAppViewContainer"] {
+    background-color: #0a0c10;
+    color: #f0f2f6;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Gradient text headers */
+.gradient-text {
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.gradient-text-pink {
+    background: linear-gradient(135deg, #ff2e93 0%, #ff8a00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 800;
+}
+
+/* Glassmorphic cards for statistics */
+.stat-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px;
+    margin-bottom: 12px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    border-color: rgba(0, 242, 254, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px 0 rgba(0, 242, 254, 0.1);
+}
+
+.stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+/* Tic-Tac-Toe Board Button Styling */
+/* We target buttons inside columns to represent the 3x3 board */
+[data-testid="column"] button {
+    height: 120px !important;
+    width: 100% !important;
+    font-size: 2.8rem !important;
+    font-weight: 800 !important;
+    font-family: 'Space Grotesk', sans-serif !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    background: rgba(255, 255, 255, 0.02) !important;
+    color: #ffffff !important;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+    backdrop-filter: blur(4px) !important;
+    margin: 0 !important;
+}
+
+/* Hover effects for board cells */
+[data-testid="column"] button:hover {
+    border-color: #00f2fe !important;
+    background: rgba(0, 242, 254, 0.04) !important;
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.25) !important;
+    transform: scale(1.03) !important;
+}
+
+/* Active clicked state */
+[data-testid="column"] button:active {
+    transform: scale(0.97) !important;
+}
+
+/* Specific styling for occupied cells (handled via text classes inside Streamlit) */
+/* Custom status boxes */
+.status-banner {
+    padding: 16px 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+    border: 1px solid transparent;
+}
+
+.status-your-turn {
+    background: rgba(0, 242, 254, 0.08);
+    border-color: rgba(0, 242, 254, 0.3);
+    color: #00f2fe;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.1);
+}
+
+.status-ai-turn {
+    background: rgba(255, 46, 147, 0.08);
+    border-color: rgba(255, 46, 147, 0.3);
+    color: #ff2e93;
+    box-shadow: 0 0 15px rgba(255, 46, 147, 0.1);
+}
+
+.status-won {
+    background: rgba(46, 213, 115, 0.08);
+    border-color: rgba(46, 213, 115, 0.3);
+    color: #2ed573;
+    box-shadow: 0 0 20px rgba(46, 213, 115, 0.2);
+}
+
+.status-lost {
+    background: rgba(255, 71, 87, 0.08);
+    border-color: rgba(255, 71, 87, 0.3);
+    color: #ff4757;
+    box-shadow: 0 0 20px rgba(255, 71, 87, 0.2);
+}
+
+.status-draw {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: #ced6e0;
+}
+
+/* Sidebar Custom Styling */
+[data-testid="stSidebar"] {
+    background-color: #0e1117 !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Adjust general streamlit widgets to fit the dark theme */
+div[data-baseweb="select"] {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+    border-radius: 8px !important;
+}
+
+/* Let's style standard sidebar buttons to look cohesive but different from the board */
+[data-testid="stSidebar"] button {
+    height: 42px !important;
+    font-size: 1rem !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+}
+[data-testid="stSidebar"] button:hover {
+    border-color: #4facfe !important;
+    background: rgba(79, 172, 254, 0.1) !important;
+}
