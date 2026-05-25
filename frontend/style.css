@@ -11,6 +11,7 @@ html, body, [data-testid="stAppViewContainer"] {
 /* Gradient text headers */
 .gradient-text {
     background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-family: 'Space Grotesk', sans-serif;
@@ -20,6 +21,7 @@ html, body, [data-testid="stAppViewContainer"] {
 
 .gradient-text-pink {
     background: linear-gradient(135deg, #ff2e93 0%, #ff8a00 100%);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-family: 'Space Grotesk', sans-serif;

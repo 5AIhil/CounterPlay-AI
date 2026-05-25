@@ -2,7 +2,7 @@
 
 A modern, fully interactive Game AI application built using a decoupled architecture: a **FastAPI** backend for thread-safe state validation and AI decision-making, coupled with a premium **Streamlit** frontend for a high-fidelity, responsive user experience.
 
-The application features a stateful LLM-based agent powered by **Groq (GPT-OSS-120B)** and orchestrated with a **LangGraph StateGraph** validation pipeline, supporting customizable difficulty modes, real-time play history logs, and a glassmorphic user interface.
+The application features a stateful LLM-based agent powered by **Groq (Llama-3.3-70b-Versatile)** and orchestrated with a **LangGraph StateGraph** validation pipeline, supporting customizable difficulty modes, real-time play history logs, and a glassmorphic user interface.
 
 ---
 
@@ -16,7 +16,7 @@ Tic-Tac-Toe is a classic two-player game played on a $3 \times 3$ grid.
 
 ### AI Engine Strategy (Groq & LangGraph)
 Rather than a deterministic algorithm (like Minimax), the AI is powered by a stateful LLM agent:
-- **LLM Engine**: Calls the `openai/gpt-oss-120b` model on **Groq** for high-speed reasoning.
+- **LLM Engine**: Calls the `llama-3.3-70b-versatile` model on **Groq** for high-speed reasoning.
 - **LangGraph Orchestration**: Executes a StateGraph to ensure spatial awareness and strict validation. The LLM's move is validated. If it chooses an occupied or invalid cell, a retry loop runs (up to 3 times) passing the error feedback back to the LLM. It falls back to a random valid move only if all retries are exhausted.
 - **Difficulty Modes**: Injects specific system instructions:
   - **Easy**: Prompts the LLM to play suboptimally or casually like a beginner.

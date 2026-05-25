@@ -1,6 +1,7 @@
 import uuid
 import threading
 from typing import List, Dict, Optional
+# pyright: ignore [missing-import]
 from pydantic import BaseModel, Field
 
 # Constants for game status

@@ -2,8 +2,11 @@ import os
 import random
 import json
 from typing import List, Optional, TypedDict
+# pyrefly: ignore [missing-import]
 from langgraph.graph import StateGraph, END
+# pyrefly: ignore [missing-import]
 from langchain_groq import ChatGroq
+# pyrefly: ignore [missing-import]
 from langchain_core.messages import SystemMessage, HumanMessage
 
 # Define the State representing the LangGraph workflow
@@ -66,7 +69,7 @@ def llm_agent_node(state: GameState) -> GameState:
         return state
 
     # Select the model and set temperature
-    llm = ChatGroq(model_name="openai/gpt-oss-120b", temperature=0.2)
+    llm = ChatGroq(model_name="llama-3.3-70b-versatile", temperature=0.2)
     
     # Enable JSON mode
     llm_json = llm.bind(response_format={"type": "json_object"})

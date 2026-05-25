@@ -13,7 +13,7 @@ graph TD
     Streamlit[Streamlit Frontend] <-->|HTTP REST / JSON| FastAPI[FastAPI Backend]
     FastAPI <-->|Thread-Safe Sessions| Engine[Game Engine]
     FastAPI <-->|StateGraph Invocation| LangGraph[LangGraph Agent Workflow]
-    LangGraph <-->|Chat Context| Groq[Groq API / GPT-OSS-120B]
+    LangGraph <-->|Chat Context| Groq[Groq API / Llama-3.3-70b-Versatile]
 ```
 
 ### Components Summary

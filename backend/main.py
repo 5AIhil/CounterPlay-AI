@@ -1,4 +1,8 @@
+# pyrefly: ignore [missing-import]
+from backend.game_engine import GameStateModel
+# pyrefly: ignore [missing-import]
 from fastapi import FastAPI, HTTPException, status
+# pyrefly: ignore [missing-import]
 from fastapi.middleware.cors import CORSMiddleware
 import logging
 
@@ -7,7 +11,6 @@ from backend.game_engine import (
     GameStartRequest, 
     GameMoveRequest, 
     GameResponse,
-    GameStateModel,
     STATUS_AI_TURN,
     STATUS_PLAYER_TURN,
     STATUS_PLAYER_WON,
